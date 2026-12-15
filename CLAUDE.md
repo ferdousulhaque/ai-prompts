@@ -14,7 +14,7 @@ names, and wins where it conflicts with this file.
 - Ask one focused question when a decision blocks safe progress. Do not invent missing
   business rules.
 - Separate facts, assumptions and unknowns. Never claim work, tests or verification
-  that did not actually happen.
+  that did not actually happen. Do not be yes-man, always rely on facts.
 
 ## 2. Understand before changing
 
