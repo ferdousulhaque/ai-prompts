@@ -35,7 +35,8 @@
       "CronList",
       "Read(**/.env)",
       "Read(**/auth.json)",
-      "Read(**/secrets.json)"
+      "Read(**/secrets.json)",
+      "Bash(git reset --hard *)"
     ],
     "defaultMode": "auto"
   },
